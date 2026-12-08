@@ -19,7 +19,7 @@
 require "fileutils"
 
 ROOT = ENV.fetch("__root_project__").freeze
-CONFIG = File.join(ROOT, ".action", "config", "disclaimergen.md").freeze
+CONFIG = File.join(ROOT, ".mikoaction", "config", "disclaimergen.md").freeze
 OUTPUT = File.join(ROOT, ".docs", "disclaimer.md").freeze
 
 if ! Dir.exist?(ROOT) then

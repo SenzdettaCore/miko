@@ -22,7 +22,7 @@ ROOT = ENV.fetch("__root_project__").freeze
 OUTPUT = File.join(ROOT, ".gitattributes").freeze
 
 CONTENT = <<~EOS.chomp
-    .action/** linguist-vendored
+    .mikoaction/** linguist-vendored
     .blsys/** linguist-vendored
     .vscode/** linguist-vendored
 

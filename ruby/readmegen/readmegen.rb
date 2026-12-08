@@ -20,7 +20,7 @@ require "yaml"
 require "fileutils"
 
 ROOT = ENV.fetch("__root_project__").freeze
-CONFIG = File.join(ROOT, ".action", "config", "readmegen.yaml").freeze
+CONFIG = File.join(ROOT, ".mikoaction", "config", "readmegen.yaml").freeze
 
 HEADER_KEYS = %w[output project version language platform license description].freeze
 SECTION_NAMES = %w[features disclaimer installation usage_example more].freeze

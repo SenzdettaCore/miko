@@ -21,7 +21,7 @@
 require "digest"
 
 ROOT = File.expand_path("..", __dir__)
-LST = File.join(ROOT, ".action", "config", "archiver.txt")
+LST = File.join(ROOT, ".mikoaction", "config", "archiver.txt")
 META = File.join(ROOT, "index.meta")
 
 GH_USER = "SenzdettaCore"

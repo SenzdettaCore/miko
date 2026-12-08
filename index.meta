@@ -1,7 +1,7 @@
 action: "ruby/creditsgen" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/creditsgen.tar.xz"
-    version: "v0.1.20261119"
-    hash: "9f2f79b0187e57e8b15222832b9fba509434f52a6e75e7c0709c4fa6a633cbfa"
+    version: "v0.1.20261208"
+    hash: "d96ad526c02dec2f71e3424153e4e360f9da516eb733dd4059778a5d7c7087fa"
 }
 
 action: "ruby/gitignore" {
@@ -12,8 +12,8 @@ action: "ruby/gitignore" {
 
 action: "ruby/gitattributes" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/gitattributes.tar.xz"
-    version: "v0.1.20261204"
-    hash: "59ec5f1ba2501600c9150d205f6bb00cbd070a82f76dd396f5ee2cccf722d42e"
+    version: "v0.1.20261208"
+    hash: "ba69028a20b17a231a855d0c7d4d4593b51f576bd15ae9379a232143ffc552cf"
 }
 
 action: "ruby/whymd" {
@@ -24,14 +24,14 @@ action: "ruby/whymd" {
 
 action: "ruby/vergen" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/vergen.tar.xz"
-    version: "v0.1.20261119"
-    hash: "66989b545b6364216e2b8a4cdc2b4ae71b0401dccc980b02936f6f8e36fa899c"
+    version: "v0.1.20261208"
+    hash: "ba842de029f6af330af77b45e6916d4f0dd911af215c81bb08e5ef714b6bbe64"
 }
 
 action: "ruby/srmdup" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/srmdup.tar.xz"
-    version: "v0.1.20261119"
-    hash: "e1c7a48a871ee8f3c3a6bd662df9f496939a96be24b2d96060b61671aae386e8"
+    version: "v0.1.20261208"
+    hash: "f1b287d939b4eb6c15e9853e8a3acf1a86da77b50ebaebd25a58a1675ad2741f"
 }
 
 action: "ruby/blsys" {
@@ -42,8 +42,8 @@ action: "ruby/blsys" {
 
 action: "ruby/disclaimergen" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/disclaimergen.tar.xz"
-    version: "v0.1.20261119"
-    hash: "eaf56b00cd4f3a01a0a66696715154c0fc99e361c3f4c562de1af44f08a65926"
+    version: "v0.1.20261208"
+    hash: "3bc49d8c259aaeed4d973cfb8e59087512abb3547664edca2597f9bdf53172bb"
 }
 
 action: "ruby/moregen" {
@@ -54,14 +54,14 @@ action: "ruby/moregen" {
 
 action: "ruby/iugen" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/iugen.tar.xz"
-    version: "v0.1.20261201"
-    hash: "7ba811f3223bccc0bb7d514b6866d03e97db2916a7d60ff7cb107816905f9a5a"
+    version: "v0.1.20261208"
+    hash: "de232623cf72e13357bc2d8845e24196333d7d2e8bbb5c6d89cc8bad8492bf2d"
 }
 
 action: "ruby/readmegen" {
     url: "raw.githubusercontent.com/SenzdettaCore/gitpusher_actions/main/ruby/readmegen.tar.xz"
-    version: "v0.1.20261119"
-    hash: "c28d5882869ce40ad562b54978cd4b616c103555e5973bc5cf7bc8bdb8ee8eda"
+    version: "v0.1.20261208"
+    hash: "a5a73dd00dfe077c592be866180355e40136be586aaa29b00c2d225c3259df76"
 }
 
 action: "ruby/vscode_settings" {

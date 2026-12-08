@@ -19,7 +19,7 @@
 require "fileutils"
 
 ROOT = ENV.fetch("__root_project__").freeze
-CONFIG = File.join(ROOT, ".action", "config", "iugen.ini").freeze
+CONFIG = File.join(ROOT, ".mikoaction", "config", "iugen.ini").freeze
 DOCS = File.join(ROOT, ".docs").freeze
 
 SECTIONS = ["Init", "Section: Installation", "Section: Uninstallation"].freeze
