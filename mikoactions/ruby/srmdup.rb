@@ -174,7 +174,7 @@ targets.each do |t|
 
         if removed.nil? then
             printf(
-                "\x1b[0;34m[*] \x1b[0mUnchanged: \x1b[0;32m%s\x1b[0m\n",
+                "\x1b[1;34m[*] \x1b[0mUnchanged: \x1b[0;32m%s\x1b[0m\n",
                 f.delete_prefix("#{root_real}/"),
             )
         else
