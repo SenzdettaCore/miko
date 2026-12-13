@@ -23,7 +23,7 @@ ROOT = ENV.fetch("__root_project__").freeze
 CONFIG = File.join(ROOT, ".mikoaction", "config", "readmegen.yaml").freeze
 
 HEADER_KEYS = %w[output project version language platform license description].freeze
-SECTION_NAMES = %w[features disclaimer installation usage_example more].freeze
+SECTION_NAMES = %w[features disclaimer git_history_warning installation usage_example more].freeze
 
 if ! Dir.exist?(ROOT) then
     printf(
@@ -170,6 +170,12 @@ sections.each do |entry|
                 "Please read #{link_for(path)} before using this tool. <br>\n" \
                 "Use this software at your own risk. <br>\n" \
                 "The author is not responsible for any damage, data loss, or issues that may result from its use."
+            )
+        when "git_history_warning"
+            path = docpath_of(body, name)
+            blocks.push(
+                "## #{title}\n" \
+                "The commit history in this repository is periodically cleaned up through history rewrites and force pushes. For full details and potential impacts, please read the #{link_for(path)}."
             )
         when "installation"
             path = docpath_of(body, name)
