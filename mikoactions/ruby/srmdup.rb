@@ -169,21 +169,23 @@ targets.each do |t|
         |k| [k, t[k] == true]
     }
 
+    printf("\x1b[?25l")
     files.each do |f|
         removed = clean(f, opts)
 
         if removed.nil? then
             printf(
-                "\x1b[1;34m[*] \x1b[0mUnchanged: \x1b[0;32m%s\x1b[0m\n",
+                "\r\x1b[1;34m[*] \x1b[0mUnchanged: \x1b[0;32m%s\x1b[0m\x1b[K",
                 f.delete_prefix("#{root_real}/"),
             )
         else
             printf(
-                "\x1b[0;32m[+] \x1b[0mCleaned: \x1b[0;32m%s \x1b[1;90m(\x1b[0;36m-%d \x1b[0;37mlines\x1b[1;90m)\x1b[0m\n",
+                "\r\x1b[0;32m[+] \x1b[0mCleaned: \x1b[0;32m%s \x1b[1;90m(\x1b[0;36m-%d \x1b[0;37mlines\x1b[1;90m)\x1b[0m\x1b[K",
                 f.delete_prefix("#{root_real}/"), removed,
             )
         end
     end
+    printf("\x1b[?25h\n")
 end
 
 # Copyright (c) 2026 Senzdetta
