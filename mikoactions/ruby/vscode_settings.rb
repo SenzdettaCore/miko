@@ -35,6 +35,12 @@ CONTENT = <<~'EOS'.chomp
         "files.insertFinalNewline": false,
         "files.trimFinalNewlines": false,
 
+        "files.associations": {
+            "*.gpc": "drools",
+            "*.meta": "drools",
+            "*.bspec": "shellscript"
+        },
+
         "[go]": {
             "editor.insertSpaces": true,
             "editor.tabSize": 4,
