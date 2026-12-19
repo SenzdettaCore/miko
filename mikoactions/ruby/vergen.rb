@@ -22,7 +22,7 @@ ROOT = ENV.fetch("__root_project__").freeze
 CONFIG = File.join(ROOT, ".mikoaction", "config", "vergen.yaml").freeze
 TARGET_KEYS = %w[File replace new].freeze
 
-NEW_VERSION = "v0.1.#{Time.now.strftime("%Y%m%d")}".freeze
+NEW_VERSION = "v0.#{Time.now.strftime("%Y%m%d.%H%M")}".freeze
 
 if ! Dir.exist?(ROOT) then
     printf(
